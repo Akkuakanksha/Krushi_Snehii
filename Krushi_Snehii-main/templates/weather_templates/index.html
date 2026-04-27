@@ -1,0 +1,73 @@
+{% extends "weather_templates/base.html" %}
+
+{% block title %}Home - Crop Disease Forecaster{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="hero-section">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <h1 class="display-4 fw-bold mb-4">
+                    <i class="bi bi-shield-check"></i> Krushi Snehii Crop Disease Forecaster
+                </h1>
+                <p class="lead mb-4">
+                    Predict crop diseases based on weather conditions and get expert recommendations 
+                    for healthy farming practices.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Back Button -->
+<div class="container my-3 text-center">
+    <a href="javascript:history.back()" class="btn btn-outline-secondary">
+        ⬅ Back
+    </a>
+</div>
+
+<!-- Main Form Section -->
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+            <div class="card shadow-lg border-0">
+                <div class="card-body p-5">
+                    <h3 class="card-title text-center mb-4">
+                        <i class="bi bi-geo-alt"></i> Check Disease Risk
+                    </h3>
+                    <p class="text-muted text-center mb-4">
+                        Enter your location to get a 3-day weather forecast and disease risk analysis
+                    </p>
+                    
+                    <form method="POST" action="{{ url_for('weather_results') }}">
+                        <div class="mb-4">
+                            <label for="location" class="form-label fw-semibold">
+                                <i class="bi bi-geo-alt-fill"></i> Location
+                            </label>
+                            <input type="text" 
+                                   class="form-control form-control-lg" 
+                                   id="location" 
+                                   name="location" 
+                                   placeholder="Enter city or village name (e.g., Mumbai, Delhi, Bangalore)"
+                                   required>
+                            <div class="form-text">
+                                Enter the name of your city or village for accurate weather data
+                            </div>
+                        </div>
+                        
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="bi bi-search"></i> Check Risk
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Features Section -->
+... (rest of your template remains unchanged)
+{% endblock %}

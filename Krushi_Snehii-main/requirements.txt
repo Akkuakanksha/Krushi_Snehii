@@ -1,0 +1,8 @@
+Flask
+numpy
+tensorflow-intel
+Pillow
+opencv-python
+opencv-contrib-python
+requests==2.31.0
+python-dotenv==1.0.0
